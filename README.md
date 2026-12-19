@@ -6,7 +6,9 @@ Tek elinle imleci taşıyabilir, nesne sürükleyebilir, sol veya sağ tıklayab
 
 ## Kurulum
 
-**Debian 13 x86-64, Python 3.13 ve GNOME X11** üzerinde test edildi. Masaüstü kontrolü X11 ve XTest gerektirir. Wayland oturumunda yalnızca önizleme çalışır. Windows ve macOS desteklenmiyor.
+**Debian 13 x86-64, Python 3.13 ve GNOME X11** üzerinde test edildi. Masaüstü kontrolü X11 ve XTest gerektirir. Wayland oturumunda yalnızca önizleme çalışır.
+
+> **Windows ve macOS şu anda desteklenmiyor.** Projeyi MIT lisansı kapsamında bu sistemlere kendiniz uyarlayabilirsiniz. `gestures.py` içindeki hareket tanıma mantığını yeniden kullanabilirsiniz. Uyarlama için X11 tabanlı fare kontrolünü ve Linux’a özgü kamera erişimini hedef işletim sistemine göre değiştirmeniz, kurulum betiklerini de güncellemeniz gerekir.
 
 Bir terminalde şu komutları çalıştır. Yalnızca sistem paketleri için yönetici izni gerekir.
 
@@ -68,3 +70,7 @@ python3 -B -m unittest test_gestures -v
 ## Lisans
 
 ElFare kaynak kodu [MIT](LICENSE) lisansı altındadır. Harici model ve üçüncü taraf bağımlılıkları kendi lisanslarına tabidir.
+
+## Geliştirme notu
+
+ElFare, GPT 6.3 Astra ile üretilmiştir.
