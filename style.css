@@ -1,0 +1,30 @@
+window.elfare, .elfare box { background-color: #111720; }
+.elfare * { font-family: "Cantarell", "Noto Sans", sans-serif; font-size: 15px; color: #f0f5fa; }
+.elfare .brand { font-size: 26px; font-weight: 800; letter-spacing: -0.6px; }
+.elfare .sub { color: #99adc1; font-size: 14px; }
+.elfare .caption { color: #9cafc3; font-size: 13px; font-weight: 700; letter-spacing: 1.4px; }
+.elfare .title { font-size: 17px; font-weight: 700; }
+.elfare .tip { color: #b4c3d4; font-size: 15px; }
+.elfare .hot { color: #65eac1; font-weight: 700; }
+.elfare .value { color: #7ce7c6; font-weight: 700; font-size: 14px; }
+.elfare box.row { padding: 5px 10px; border-radius: 13px; border: 1px solid transparent; }
+.elfare box.row box { background-color: transparent; }
+.elfare box.row.selected { background-color: #16312e; border-color: #245347; }
+.elfare .selected .title { color: #81f6cf; }
+.elfare button { background-image: none; background-color: #202b39; border: 1px solid #344150; box-shadow: none; text-shadow: none; border-radius: 11px; padding: 7px 16px; }
+.elfare button label { font-weight: 700; }
+.elfare button:hover { background-color: #2c3a4a; }
+.elfare button:disabled, .elfare checkbutton:disabled { opacity: .52; }
+.elfare button.primary { background-color: #64ebbe; border: none; min-height: 36px; }
+.elfare button.primary:hover { background-color: #86f9d2; }
+.elfare button.primary label { color: #092720; font-size: 16px; font-weight: 800; }
+.elfare button.primary.stop { background-color: #ffcd76; }
+.elfare button.primary.stop:hover { background-color: #ffda97; }
+.elfare checkbutton label { color: #c5d4e3; font-size: 14px; }
+.elfare check { background-image: none; background-color: #1c2632; border: 1px solid #435466; box-shadow: none; color: #0c2a25; border-radius: 5px; margin-right: 4px; }
+.elfare check:checked { background-color: #64ebbe; border-color: #64ebbe; }
+.elfare scale { padding: 8px 9px; }
+.elfare scale trough, .elfare scale highlight { background-image: none; background-color: #303e4e; border: 0; min-height: 5px; box-shadow: none; }
+.elfare scale highlight { background-color: #64ebbe; }
+.elfare scale slider { background-image: none; background-color: #f5faff; border: none; box-shadow: none; min-width: 16px; min-height: 16px; margin: -6px; }
+.elfare separator { background-color: #283543; min-height: 1px; }

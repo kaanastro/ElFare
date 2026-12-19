@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.env*
+model/hand_landmarker.*
+*.mp4
+*.mkv
+*.avi
+*.mp3
+*.wav
+work/
+takes/
